@@ -1,16 +1,25 @@
-## Hi there 👋
+# Javier Castañeda Ruiz
 
-<!--
-**javiercastanedaruiz/javiercastanedaruiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Consumer Health Executive focused on AI, Personalized Preventive Health and Healthcare Ecosystems.
 
-Here are some ideas to get you started:
+For nearly 30 years, I have worked across Consumer Health, pharmacy, omnichannel healthcare environments and strategic business transformation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My current focus is the convergence between:
+- AI
+- Personalized Health
+- Preventive Healthcare
+- Patient Engagement
+- Healthcare Interoperability
+- Digital Health Ecosystems
+- Longevity & Wellness
+
+Areas of interest:
+- Healthcare AI
+- Conversational AI in healthcare
+- Pharmacy transformation
+- Omnichannel patient ecosystems
+- Consumer Health innovation
+- Personalized nutrition & genomics
+- Preventive health platforms
+
+Currently exploring how AI and healthcare ecosystems may reshape the future of preventive and personalized health in Europe.
